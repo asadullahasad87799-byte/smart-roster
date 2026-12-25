@@ -1,10 +1,14 @@
 # Rosterlane
 
+[Open the live roster](https://rosterlane-ops.simmyyy56.chatgpt.site/) · [Approach note](APPROACH.md) · [Two-minute walkthrough](#reviewer-walkthrough)
+
+No login is required. Each reviewer gets a separate workspace in their browser.
+
 A monthly roster planner for customer operations. An operations manager can configure coverage, change availability, inspect every staffing decision, assign qualified replacements and export the full month. All names and staffing arrangements are fictional.
 
 **Start with December 2026.** The sample has 40 employees, five pods, 25 brands, four processes and 55 operating rules. Four of 1,560 required person-shifts are purposely uncovered. The distinction between a missing worker and an overridden preference is visible in **Conflicts**.
 
-## Try the demo without installing dependencies
+## Offline demo
 
 Open [the standalone app file](docs/index.html), choose **Download raw file**, then open the downloaded HTML in Chrome or Edge. The sample data is fictional and no login is required. Follow the [reviewer walkthrough](#reviewer-walkthrough) or read the [approach note](APPROACH.md).
 
