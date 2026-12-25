@@ -1,0 +1,34 @@
+{
+  "name": "smart-roster",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --experimental-strip-types --test --test-isolation=none test/*.test.ts",
+    "preview": "vite preview",
+    "start": "node --experimental-strip-types server.mjs",
+    "test:ui": "npm run build && node test/ui.mjs",
+    "bundle": "npm run build && node bundle.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.5",
+    "idb": "^8.0.3",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.10.3",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}
